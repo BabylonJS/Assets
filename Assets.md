@@ -621,6 +621,7 @@
 | surface_transmission_glb<br/>meshes/SurfaceTinting/surface_transmission.glb | surface_transmission_glb (meshes) - preview unavailable |
 | pine-forest-ruins-f35-b10_glb<br/>meshes/PineForest/pine-forest-ruins-f35-b10.glb | pine-forest-ruins-f35-b10_glb (meshes) - preview unavailable |
 | pine-forest-ruins-f35-b10-casters_glb<br/>meshes/PineForest/pine-forest-ruins-f35-b10-casters.glb | pine-forest-ruins-f35-b10-casters_glb (meshes) - preview unavailable |
+| romanesque-church_glb<br/>meshes/RomanesqueChurch/romanesque-church.glb | romanesque-church_glb (meshes) - preview unavailable |
 
 ## nme
 
