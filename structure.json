@@ -4264,6 +4264,12 @@
       "rootUrl": "meshes/PineForest",
       "filename": "pine-forest-ruins-f35-b10-casters.glb",
       "name": "pine-forest-ruins-f35-b10-casters_glb"
+    },
+    {
+      "path": "meshes/RomanesqueChurch/romanesque-church.glb",
+      "rootUrl": "meshes/RomanesqueChurch",
+      "filename": "romanesque-church.glb",
+      "name": "romanesque-church_glb"
     }
   ],
   "nme": [

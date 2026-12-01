@@ -1,0 +1,44 @@
+ROMANESQUE CHURCH DEMO ASSET — CREDITS AND LICENSE
+
+The (modified) asset, atlas and previews are dedicated under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+1. Church, by stereoscopic (OpenGameArt, August 4, 2019).
+   Source: https://opengameart.org/content/church-0
+   Original: https://opengameart.org/sites/default/files/Church.blend
+   The original page lists “License(s): CC0” and states “CC0 Public Domain”
+   under “Copyright/Attribution Notice.”
+   Reused: pews, altar/platform, crosses, candleholders and organ pipework.
+   Adapted: scaled and repositioned furnishings; replaced their material/UV
+   setup; removed six single-face enclosure panels and unused decor, old
+   materials, lights and cameras. Rebuilt the envelope as solid masonry and a
+   timber barrel vault, including a continuous floor, closed ends, two
+   arcades and ten fitted round-headed openings with independent glass.
+
+2. The Virgin Mary and Five Standing Saints above Predella Panels (Boppard
+   stained glass, 1440–46), The Metropolitan Museum of Art,
+   The Cloisters Collection, 1937, accession 37.52.1–.6, object 473007.
+   https://www.metmuseum.org/art/collection/search/473007
+   https://collectionapi.metmuseum.org/public/collection/v1/objects/473007
+   https://images.metmuseum.org/CRDImages/cl/original/h1_37.52.1-6.jpg
+   The official API says “isPublicDomain”: true. Met Open Access makes images
+   of public-domain artworks available “for unrestricted use under Creative
+   Commons Zero (CC0)”: https://www.metmuseum.org/en/hubs/open-access
+   Adapted: four photographic crops rectified, graded, masked to the new arch
+   profile, and padded into an RGB atlas.
+
+3. Poly Haven PBR maps. https://polyhaven.com/license states:
+   “Our assets are all licensed as CC0” and “You can redistribute them”.
+   Stone Brick Wall 001 — Dimitrios Savva (photography), Rico Cilliers (processing)
+   https://polyhaven.com/a/stone_brick_wall_001
+   Stone Tiles 02 — Charlotte Baglioni
+   https://polyhaven.com/a/stone_tiles_02
+   Rough Wood — Rob Tuytel
+   https://polyhaven.com/a/rough_wood
+   Planks Brown 10 — Rob Tuytel
+   https://polyhaven.com/a/planks_brown_10
+   Adapted: tiled UVs, compact RGB8 tangent-space normals and packed glTF
+   roughness. The bronze material uses constant PBR factors only.
+
+GLB packaging: textures use mipmapped KTX2 UASTC with Zstandard
+supercompression (KHR_texture_basisu); geometry uses EXT_meshopt_compression.
